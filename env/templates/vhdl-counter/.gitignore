@@ -1,0 +1,12 @@
+# GHDL / NVC build artifacts
+*.o
+*.cf
+e~*.o
+work/
+# elaborated executable (non-mcode GHDL backends)
+/counter_tb
+# simulation waveforms
+*.vcd
+*.ghw
+# Python
+__pycache__/

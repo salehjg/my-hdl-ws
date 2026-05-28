@@ -1,0 +1,6 @@
+# Icarus Verilog artifacts
+*.vvp
+# simulation waveforms
+*.vcd
+# Python
+__pycache__/

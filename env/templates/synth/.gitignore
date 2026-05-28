@@ -1,0 +1,6 @@
+# Yosys outputs
+*.json
+*.dot
+*.svg
+# Python
+__pycache__/

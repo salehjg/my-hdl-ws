@@ -313,6 +313,10 @@ Quick start:
   SystemVerilog: verilator --binary --timing -j 0 tb.sv && ./obj_dir/Vtb
   Synthesis:   yosys -p "read_verilog design.v; synth; stat"
   Waveforms:   gtkwave dump.vcd        (\$dumpfile/\$dumpvars in your testbench)
+
+Try the worked examples (counter, adder, ALU):
+  cd templates && make                 # build + simulate all of them
+  cd templates/sv-counter && make wave # simulate one and view the waveform
 EOF
 }
 

@@ -1,0 +1,8 @@
+# Verilator build tree
+obj_dir/
+# simulation waveforms
+*.vcd
+# sv2v-generated Verilog
+/counter.v
+# Python
+__pycache__/
