@@ -1,0 +1,32 @@
+# Simulation / build artifacts for every sv-for-design example.
+# Designs, testbenches, Makefiles, run.py and README.md are tracked; nothing
+# a tool regenerates is.
+
+# Verilator
+obj_dir/
+
+# Icarus Verilog
+*.vvp
+sim.vvp
+
+# Waveforms
+*.vcd
+*.fst
+
+# Yosys / synthesis scratch
+*.json
+*.dot
+*.svg
+abc.history
+
+# sv2v intermediate (design.sv -> design.v)
+# (only the generated .v; hand-written .v, if any, would need a negate rule)
+*_sv2v.v
+
+# GTKWave saved layouts are intentionally NOT ignored — commit wave.gtkw if
+# you want a reusable signal layout.
+
+# editor / OS cruft
+*.swp
+*~
+.DS_Store

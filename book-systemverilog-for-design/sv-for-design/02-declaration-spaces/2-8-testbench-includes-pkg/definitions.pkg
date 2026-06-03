@@ -1,0 +1,24 @@
+// Example 2-6 (book p. 21) — Package with conditional compilation.
+//
+// `ifndef-guarded so it is safe to `include this file from any number of
+// source files in a multi-file compilation: the first include compiles the
+// package and imports it into $unit; subsequent includes are skipped.
+
+`ifndef DEFS_DONE
+`define DEFS_DONE
+
+  package definitions;
+    parameter VERSION = "1.1";
+    typedef enum logic [1:0] {ADD, SUB, MUL} opcodes_t;
+    typedef struct packed {       // packed so iverilog accepts it
+      logic [31:0] a, b;
+      opcodes_t    opcode;
+    } instruction_t;
+    function automatic [31:0] multiplier (input [31:0] a, b);
+      return a * b;   // abstract multiplier
+    endfunction
+  endpackage
+
+  import definitions::*;   // make package items visible in $unit
+
+`endif
